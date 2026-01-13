@@ -1,0 +1,77 @@
+@media (max-width: 1200px) {
+    .gallery_images {
+        justify-content: center;
+    }
+
+    .gallery_images img {
+        max-width: 540px;
+        width: 100%;
+    }
+
+    .about img {
+        width: 100%;
+    }
+
+    .footer_inner {
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 992px) {
+
+    hero_title {
+        font-size: 100px;
+    }
+
+    .car {
+        flex-direction: column;
+    }
+
+    .about_text {
+        margin-bottom: 90px;
+    }
+}
+
+@media (max-width: 992px) {}
+
+@media (max-width: 768px) {
+    .footer_inner {
+        flex-direction: column;
+        gap: 100px;
+    }
+}
+
+@media (max-width: 576px) {
+    .inner {
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 15px;
+    }
+
+    .list {
+        gap: 20px;
+    }
+
+    .hero_title {
+        font-size: 64px;
+    }
+
+    hero_btn {
+        padding: 12px 50px;
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 390px) {}
+
+.footer_right {
+    gap: 100px;
+}
+
+.car_title {
+    font-size: 28px;
+}
+
+.car_texs {
+    font-size: 18px;
+}
